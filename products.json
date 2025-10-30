@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "nombre": "Laptop HP Pavilion 15",
+    "precio": 14500,
+    "imagen": "https://i.pinimg.com/736x/5a/1b/84/5a1b845b4f810adf110ead5993c61796.jpg"
+  },
+  {
+    "id": 2,
+    "nombre": "Smartphone Samsung Galaxy A55",
+    "precio": 8999,
+    "imagen": "https://i.pinimg.com/736x/68/eb/61/68eb61a88d9cdadf5636bcb18c3c3b8f.jpg"
+  },
+  {
+    "id": 3,
+    "nombre": "Audífonos Sony WH-1000XM5",
+    "precio": 7200,
+    "imagen": "https://i.pinimg.com/736x/7e/aa/0e/7eaa0ef1922c419f57e13c9da6ed7dc2.jpg"
+  },
+  {
+    "id": 4,
+    "nombre": "Smartwatch Xiaomi Mi Watch",
+    "precio": 2599,
+    "imagen": "https://i.pinimg.com/736x/a5/2d/7d/a52d7d88e91c3eeb206abe627e1061b3.jpg"
+  },
+  {
+    "id": 5,
+    "nombre": "Teclado Mecánico Redragon Kumara K552",
+    "precio": 1299,
+    "imagen": "https://i.pinimg.com/736x/7d/39/39/7d3939a449d49568723455058462e0c3.jpg"
+  },
+  {
+    "id": 6,
+    "nombre": "Mouse Logitech G502 HERO",
+    "precio": 899,
+    "imagen": "https://i.pinimg.com/1200x/24/d8/24/24d824db0be963dffa9eef448a28b740.jpg"
+  },
+  {
+    "id": 7,
+    "nombre": "Monitor LG Ultrawide 29''",
+    "precio": 4999,
+    "imagen": "https://i.pinimg.com/1200x/f4/fa/21/f4fa21459d3a53d01b8c1fe53d90bb69.jpg"
+  },
+  {
+    "id": 8,
+    "nombre": "Silla Gamer Cougar Armor One",
+    "precio": 6200,
+    "imagen": "https://i.pinimg.com/1200x/bd/68/51/bd6851ae3ce03011c4d5bc9be85c09df.jpg"
+  },
+  {
+    "id": 9,
+    "nombre": "Disco Duro Externo Seagate 2TB",
+    "precio": 1799,
+    "imagen": "https://i.pinimg.com/736x/9d/53/4e/9d534eb999b13d6c8ffc7a4ef3dbe996.jpg"
+  },
+  {
+    "id": 10,
+    "nombre": "Memoria USB Kingston 64GB",
+    "precio": 299,
+    "imagen": "https://i.pinimg.com/474x/df/97/d3/df97d3b9d3942cc422bebbe05eb9fe77.jpg"
+  },
+  {
+    "id": 11,
+    "nombre": "Cámara Web Logitech C920 HD Pro",
+    "precio": 1850,
+    "imagen": "https://i.pinimg.com/736x/71/95/8a/71958aebdf4ea08db6746d3bddf9aebc.jpg"
+  },
+  {
+    "id": 12,
+    "nombre": "Tablet Apple iPad 10.2'' (9ª Gen)",
+    "precio": 10899,
+    "imagen": "https://i.pinimg.com/736x/2e/f6/6b/2ef66b2dc23c0230393891300639f3e1.jpg"
+  },
+  {
+    "id": 13,
+    "nombre": "Impresora Epson EcoTank L3250",
+    "precio": 4499,
+    "imagen": "https://i.pinimg.com/1200x/20/66/e5/2066e5e541a04bccb887503dd9413345.jpg"
+  },
+  {
+    "id": 14,
+    "nombre": "Bocina Bluetooth JBL Flip 6",
+    "precio": 2599,
+    "imagen": "https://i.pinimg.com/736x/d8/b2/80/d8b280c8ba220c39d9a2c52995b4e4dc.jpg"
+  },
+  {
+    "id": 15,
+    "nombre": "Consola Nintendo Switch OLED",
+    "precio": 8499,
+    "imagen": "https://i.pinimg.com/1200x/65/68/d4/6568d4f940af208209ecdd0419d2ed0a.jpg"
+  },
+  {
+    "id": 16,
+    "nombre": "Control Xbox Series X Original",
+    "precio": 1699,
+    "imagen": "https://i.pinimg.com/1200x/b5/f5/98/b5f598b9c7ea90ffa2e8dfef2b9e8bbc.jpg"
+  },
+  {
+    "id": 17,
+    "nombre": "Smart TV Samsung 50'' 4K UHD",
+    "precio": 9999,
+    "imagen": "https://i.pinimg.com/1200x/a8/83/ba/a883ba92231b6a4a4b2088394bbf50e9.jpg"
+  },
+  {
+    "id": 18,
+    "nombre": "Router TP-Link Archer AX23 Wi-Fi 6",
+    "precio": 1899,
+    "imagen": "https://i.pinimg.com/736x/67/46/be/6746beeb8c2f67b3d3445d1d47ac9b6b.jpg"
+  },
+  {
+    "id": 19,
+    "nombre": "Refrigerador Mabe 11 Pies",
+    "precio": 10499,
+    "imagen": "https://i.pinimg.com/1200x/bf/d9/65/bfd965423e6aacacf7292ec10b1709e3.jpg"
+  },
+  {
+    "id": 20,
+    "nombre": "Horno de Microondas Panasonic 1.2 pies³",
+    "precio": 2499,
+    "imagen": "https://i.pinimg.com/736x/b2/ed/4d/b2ed4d5012dd0ee939bd4101ec989525.jpg"
+  }
+]
